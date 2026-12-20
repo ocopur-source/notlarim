@@ -1,8 +1,8 @@
 # Gizlilik Politikası / Privacy Policy
 
 **Uygulama / App:** Notlarım (My Notes)
-**Geliştirici / Developer:** [ADINIZ veya ŞİRKET ADINIZ / YOUR NAME]
-**İletişim / Contact:** [E-POSTA ADRESİNİZ / YOUR EMAIL]
+**Geliştirici / Developer:** [Oğuz ÇOPUR]
+**İletişim / Contact:** [ocopur@yahoo.com]
 **Son güncelleme / Last updated:** 20 Aralık 2026 / December 20, 2026
 
 [Türkçe](#türkçe) · [English](#english)
@@ -53,7 +53,7 @@ Notlarınız yalnızca cihazınızda olduğundan, bunları uygulama içinden ist
 Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır, tarih en üstte belirtilir.
 
 ### 10. İletişim
-Sorularınız için: **[E-POSTA ADRESİNİZ]**
+Sorularınız için: **[ocopur@yahoo.com]**
 
 ---
 
@@ -101,4 +101,4 @@ Because your notes exist only on your device, you can view, edit, delete, or bac
 This policy may be updated. The current version is published on this page, with the date shown at the top.
 
 ### 10. Contact
-For questions: **[YOUR EMAIL]**
+For questions: **[ocopur@yahoo.com]**
